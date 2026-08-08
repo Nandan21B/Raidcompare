@@ -1,0 +1,9 @@
+com\ridecompare\repositories\UserRepository.class
+com\ridecompare\RideCompareApplication.class
+com\ridecompare\models\User.class
+com\ridecompare\services\FareCalculationService.class
+com\ridecompare\models\SearchHistory.class
+com\ridecompare\repositories\SearchHistoryRepository.class
+com\ridecompare\controllers\RideApiController.class
+com\ridecompare\controllers\WebController.class
+com\ridecompare\services\GoogleMapsService.class
